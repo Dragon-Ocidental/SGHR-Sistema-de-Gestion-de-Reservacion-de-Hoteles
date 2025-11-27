@@ -1,0 +1,13 @@
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\bin\Debug\net8.0\SGHR.Infraestructure.deps.json
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\bin\Debug\net8.0\SGHR.Infraestructure.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\bin\Debug\net8.0\SGHR.Infraestructure.pdb
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\SGHR.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\SGHR.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\SGHR.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\SGHR.Infraestructure.AssemblyInfo.cs
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\SGHR.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\SGHR.Infraestructure.sourcelink.json
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\SGHR.Infraestructure.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\refint\SGHR.Infraestructure.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\SGHR.Infraestructure.pdb
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Infraestructure\obj\Debug\net8.0\ref\SGHR.Infraestructure.dll

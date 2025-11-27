@@ -1,0 +1,12 @@
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\bin\Debug\net8.0\SGHR.Model.deps.json
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\bin\Debug\net8.0\SGHR.Model.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\bin\Debug\net8.0\SGHR.Model.pdb
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\SGHR.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\SGHR.Model.AssemblyInfoInputs.cache
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\SGHR.Model.AssemblyInfo.cs
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\SGHR.Model.csproj.CoreCompileInputs.cache
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\SGHR.Model.sourcelink.json
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\SGHR.Model.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\refint\SGHR.Model.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\SGHR.Model.pdb
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Model\obj\Debug\net8.0\ref\SGHR.Model.dll

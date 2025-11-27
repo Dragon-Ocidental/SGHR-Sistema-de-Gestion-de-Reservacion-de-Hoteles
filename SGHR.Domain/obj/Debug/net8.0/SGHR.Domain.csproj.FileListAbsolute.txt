@@ -1,0 +1,12 @@
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\bin\Debug\net8.0\SGHR.Domain.deps.json
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\bin\Debug\net8.0\SGHR.Domain.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\bin\Debug\net8.0\SGHR.Domain.pdb
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\SGHR.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\SGHR.Domain.AssemblyInfoInputs.cache
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\SGHR.Domain.AssemblyInfo.cs
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\SGHR.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\SGHR.Domain.sourcelink.json
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\SGHR.Domain.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\refint\SGHR.Domain.dll
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\SGHR.Domain.pdb
+C:\Users\kevin\Documents\Repositorios-GITHUB\SGHR\SGHR.Domain\obj\Debug\net8.0\ref\SGHR.Domain.dll

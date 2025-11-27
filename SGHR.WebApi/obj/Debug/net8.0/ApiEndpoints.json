@@ -1,0 +1,1132 @@
+[
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.AmenityController",
+    "Method": "Post",
+    "RelativePath": "api/Amenity/Create-Amenity",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createAmenity",
+        "Type": "SGHR.Application.Dtos.Configuration.Habitaciones.Amenity.CreateAmenityDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.AmenityController",
+    "Method": "Get",
+    "RelativePath": "api/Amenity/Get-Amenity",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.AmenityController",
+    "Method": "Get",
+    "RelativePath": "api/Amenity/Get-By-ID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.AmenityController",
+    "Method": "Delete",
+    "RelativePath": "api/Amenity/Remove-Amenity",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.AmenityController",
+    "Method": "Put",
+    "RelativePath": "api/Amenity/Update-Amenity",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateAmenity",
+        "Type": "SGHR.Application.Dtos.Configuration.Habitaciones.Amenity.UpdateAmenityDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Sesiones.AuthenticationController",
+    "Method": "CloseSerionAsync",
+    "RelativePath": "api/Authentication/Authentication-CloseSesion",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Sesiones.AuthenticationController",
+    "Method": "LoginSesionAsync",
+    "RelativePath": "api/Authentication/Authentication-Login",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "correo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "contrase\u00F1a",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Sesiones.AuthenticationController",
+    "Method": "RegistrarUsuarioAsync",
+    "RelativePath": "api/Authentication/Authentication-Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuariodto",
+        "Type": "SGHR.Application.Dtos.Configuration.Users.Usuario.CreateUsuarioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.CategoriaController",
+    "Method": "PostAsync",
+    "RelativePath": "api/Categoria/Create-Categoria",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "categoriaDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Habitaciones.Categoria.CreateCategoriaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.CategoriaController",
+    "Method": "GetByIDAsync",
+    "RelativePath": "api/Categoria/Get-Categoria-By-ID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.CategoriaController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Categoria/Get-Categorias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.CategoriaController",
+    "Method": "DeleteAsync",
+    "RelativePath": "api/Categoria/Remove-Categoria",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.CategoriaController",
+    "Method": "PutAsync",
+    "RelativePath": "api/Categoria/Update-Categoria",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "categoriaDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Habitaciones.Categoria.UpdateCategoriaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.ClienteController",
+    "Method": "PostAsync",
+    "RelativePath": "api/Cliente/Create-Cliente",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createClienteDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Users.Cliente.CreateClienteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.ClienteController",
+    "Method": "GetByCedulaAsync",
+    "RelativePath": "api/Cliente/Get-Cliente-by-cedula",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cedula",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.ClienteController",
+    "Method": "GetIdAsync",
+    "RelativePath": "api/Cliente/Get-Cliente-ByID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.ClienteController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Cliente/Get-Clientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.ClienteController",
+    "Method": "DeleteAsync",
+    "RelativePath": "api/Cliente/Remove-Cliente",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.ClienteController",
+    "Method": "PutAsync",
+    "RelativePath": "api/Cliente/Update-Cliente",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateClienteDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Users.Cliente.UpdateClienteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.DashBoardController",
+    "Method": "GetDashboardData",
+    "RelativePath": "api/DashBoard/GetDataDashBoard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.HabitacionController",
+    "Method": "PostAsync",
+    "RelativePath": "api/Habitacion/Create-Habitacion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Habitaciones.Habitacion.CreateHabitacionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.HabitacionController",
+    "Method": "GetByNumeroHabitacionAsync",
+    "RelativePath": "api/Habitacion/Get-Habitacion-By-NumeroHabitacion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroHabitacion",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.HabitacionController",
+    "Method": "GetByIDAsync",
+    "RelativePath": "api/Habitacion/Get-Habitacion-ByID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.HabitacionController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Habitacion/Get-Habitaciones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.HabitacionController",
+    "Method": "GetAllDisponiblesAsync",
+    "RelativePath": "api/Habitacion/Get-Habitaciones-disponibles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.HabitacionController",
+    "Method": "GetAllDisponibleDateAsync",
+    "RelativePath": "api/Habitacion/Get-Habitaciones-disponibles-date",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fechainicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechafin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.HabitacionController",
+    "Method": "DeleteAsync",
+    "RelativePath": "api/Habitacion/Remove-Habitacion",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.HabitacionController",
+    "Method": "PutAsync",
+    "RelativePath": "api/Habitacion/Update-Habitacion",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Habitaciones.Habitacion.UpdateHabitacionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.MantenimientoController",
+    "Method": "PostAsync",
+    "RelativePath": "api/Mantenimiento/Create-Mantenimiento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Operaciones.Mantenimiento.CreateMantenimientoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.MantenimientoController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Mantenimiento/Get-All",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.MantenimientoController",
+    "Method": "GetByIdAsync",
+    "RelativePath": "api/Mantenimiento/Get-By-Id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.MantenimientoController",
+    "Method": "DeleteAsync",
+    "RelativePath": "api/Mantenimiento/Remove-Mantenimiento",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.MantenimientoController",
+    "Method": "PutAsync",
+    "RelativePath": "api/Mantenimiento/Update-Mantenimiento",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UpdateDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Operaciones.Mantenimiento.UpdateMantenimientoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.PagoController",
+    "Method": "PutAnularPagoAsync",
+    "RelativePath": "api/Pago/Anular-Pago",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPago",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.PagoController",
+    "Method": "GetPagosAsync",
+    "RelativePath": "api/Pago/Get-Pagos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.PagoController",
+    "Method": "GetPagobyIDAsync",
+    "RelativePath": "api/Pago/Get-PagosByID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.PagoController",
+    "Method": "GetResumenPagosAsync",
+    "RelativePath": "api/Pago/Get-Resumen-Pagos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.PagoController",
+    "Method": "PostPagoAsync",
+    "RelativePath": "api/Pago/Realizar-Pago",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "realizarPagoDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Operaciones.Pago.RealizarPagoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.PisoController",
+    "Method": "PostAsync",
+    "RelativePath": "api/Piso/Create-Piso",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Habitaciones.Piso.CreatePisoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.PisoController",
+    "Method": "GetByIDAsync",
+    "RelativePath": "api/Piso/Get-Piso-ByID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.PisoController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Piso/Get-Pisos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.PisoController",
+    "Method": "DeleteAsync",
+    "RelativePath": "api/Piso/Remove-Piso",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Habitaciones.PisoController",
+    "Method": "PutAsync",
+    "RelativePath": "api/Piso/Update-Piso",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Habitaciones.Piso.UpdatePisoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.ReporteController",
+    "Method": "PostAsync",
+    "RelativePath": "api/Reporte/create-Reporte",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createReporteDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Operaciones.Reporte.CreateReporteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.ReporteController",
+    "Method": "GetByIDAsync",
+    "RelativePath": "api/Reporte/get-Reporte-ById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.ReporteController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Reporte/get-Reportes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.ReporteController",
+    "Method": "DeleteAsync",
+    "RelativePath": "api/Reporte/Remove-Reporte",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Operaciones.ReporteController",
+    "Method": "PutAsync",
+    "RelativePath": "api/Reporte/update-Reporte",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateReporteDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Operaciones.Reporte.UpdateReporteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ReservaController",
+    "Method": "AddServicioAdicional",
+    "RelativePath": "api/Reserva/Add-Servicio-Adicional-to-Reserva",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "nameServicio",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ReservaController",
+    "Method": "PostAsync",
+    "RelativePath": "api/Reserva/Create-Reserva",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Reservas.Reserva.CreateReservaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ReservaController",
+    "Method": "GetByIDAsync",
+    "RelativePath": "api/Reserva/Get-Reserva-ByID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ReservaController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Reserva/Get-Reservas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ReservaController",
+    "Method": "GetServicioByReservaIDAsync",
+    "RelativePath": "api/Reserva/Get-Servicios-By-ReservaID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ReservaController",
+    "Method": "DeleteAsync",
+    "RelativePath": "api/Reserva/Remove-Reserva",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ReservaController",
+    "Method": "RemoveServicioAdicional",
+    "RelativePath": "api/Reserva/Remove-Servicio-Adicional-to-Reserva",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "nombreServicio",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ReservaController",
+    "Method": "PutAsync",
+    "RelativePath": "api/Reserva/Update-Reserva",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Reservas.Reserva.UpdateReservaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ServicioAdicionalController",
+    "Method": "Post",
+    "RelativePath": "api/ServicioAdicional/Create-Servicio-Adicional",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "servicioAdicionalDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Reservas.ServicioAdicional.CreateServicioAdicionalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ServicioAdicionalController",
+    "Method": "GetAsync",
+    "RelativePath": "api/ServicioAdicional/Get-Servicio-Adicional",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ServicioAdicionalController",
+    "Method": "Get",
+    "RelativePath": "api/ServicioAdicional/Get-Servicio-Adicional-By-ID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ServicioAdicionalController",
+    "Method": "Delete",
+    "RelativePath": "api/ServicioAdicional/Remove-Servicio-Adicional",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.ServicioAdicionalController",
+    "Method": "Put",
+    "RelativePath": "api/ServicioAdicional/Update-Servicio-Adicional",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateServicioAdicionalDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Reservas.ServicioAdicional.UpdateServicioAdicionalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Sesiones.SesionController",
+    "Method": "CheckSesionActivityByUserID",
+    "RelativePath": "api/Sesion/CheckSesionActivityByUserID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Sesiones.SesionController",
+    "Method": "GetByUser",
+    "RelativePath": "api/Sesion/GetSesionByUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Sesiones.SesionController",
+    "Method": "PostCloseSesionByUserID",
+    "RelativePath": "api/Sesion/PutCloseSesionByUserID",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Sesiones.SesionController",
+    "Method": "UpdateActivitySesionByUser",
+    "RelativePath": "api/Sesion/UpdateActivitySesionByUser",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.TarifaController",
+    "Method": "PostAsync",
+    "RelativePath": "api/Tarifa/Create-Tarifa",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createTarifaDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Reservas.Tarifa.CreateTarifaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.TarifaController",
+    "Method": "GetByIDAsync",
+    "RelativePath": "api/Tarifa/Get-Tarifa-ByID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.TarifaController",
+    "Method": "GetAsync",
+    "RelativePath": "api/Tarifa/Get-Tarifas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.TarifaController",
+    "Method": "DeleteAsync",
+    "RelativePath": "api/Tarifa/Remove-Tarifa",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Reservas.TarifaController",
+    "Method": "PutAsync",
+    "RelativePath": "api/Tarifa/Update-Tarifa",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateTarifaDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Reservas.Tarifa.UpdateTarifaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.UsuarioController",
+    "Method": "Post",
+    "RelativePath": "api/Usuario/create-Usuario",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createUsuarioDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Users.Usuario.CreateUsuarioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.UsuarioController",
+    "Method": "GetByID",
+    "RelativePath": "api/Usuario/Get-Usuario-By-Id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.UsuarioController",
+    "Method": "Get",
+    "RelativePath": "api/Usuario/Get-Usuarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.UsuarioController",
+    "Method": "Delete",
+    "RelativePath": "api/Usuario/Remove-Usuario",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SGHR.Api.Controllers.Usuarios.UsuarioController",
+    "Method": "Put",
+    "RelativePath": "api/Usuario/update-Usuario",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateUsuarioDto",
+        "Type": "SGHR.Application.Dtos.Configuration.Users.Usuario.UpdateUsuarioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

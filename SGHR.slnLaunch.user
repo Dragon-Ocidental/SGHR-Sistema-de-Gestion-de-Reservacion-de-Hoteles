@@ -1,0 +1,28 @@
+[
+  {
+    "Name": "WPF",
+    "Projects": [
+      {
+        "Path": "SGHR.Api\\SGHR.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WPFapp\\SGHR.WPFapp.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "SGHR.Api\\SGHR.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SGHR.WebApi\\SGHR.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
